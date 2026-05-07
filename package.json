@@ -1,0 +1,12 @@
+{
+  "name": "okd-test-crud",
+  "version": "1.0.0",
+  "description": "Simple Node.js CRUD API for OKD testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
