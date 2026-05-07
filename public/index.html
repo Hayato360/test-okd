@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OKD CRUD Manager</title>
+    <meta name="description" content="Manage items in the OKD CRUD test application">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="app-container">
+        <header>
+            <h1>Item Manager</h1>
+            <p>OKD Test Environment</p>
+        </header>
+
+        <section class="form-section">
+            <h2>Add New Item</h2>
+            <form id="itemForm">
+                <input type="hidden" id="editId">
+                <div class="input-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required placeholder="e.g. Test Widget">
+                </div>
+                <div class="input-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" rows="3" placeholder="Description of the item..."></textarea>
+                </div>
+                <div class="button-group">
+                    <button type="submit" id="submitBtn" class="btn btn-primary">Create Item</button>
+                    <button type="button" id="cancelBtn" class="btn btn-secondary hidden">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>Current Items</h2>
+            <div id="loading" class="loading">Loading items...</div>
+            <div id="itemList" class="item-list">
+                <!-- Items will be injected here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

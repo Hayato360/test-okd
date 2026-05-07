@@ -3,6 +3,7 @@ const app = express();
 const port = process.env.PORT || 8080;
 
 app.use(express.json());
+app.use(express.static('public'));
 
 // In-memory data store
 let items = [
@@ -16,11 +17,6 @@ const generateId = () => {
 };
 
 // --- Routes ---
-
-// Health check
-app.get('/', (req, res) => {
-    res.status(200).json({ status: 'OK', message: 'Welcome to the OKD Test CRUD API' });
-});
 
 // Create (POST)
 app.post('/items', (req, res) => {
